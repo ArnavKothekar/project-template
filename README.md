@@ -5,7 +5,7 @@
 ### Create the venv
 
 ```powershell
-python -m venv .venv
+python -m venv .venv # Creates a new python install with its own packages folder
 ```
 
 - Keeps packages isolated from the global Python install
@@ -16,13 +16,13 @@ python -m venv .venv
 ### Important Lines
 ```powershell
 Set-Location .\py-proj
-. .\.venv\Scripts\Activate.ps1 # Set up venv
+. .\.venv\Scripts\Activate.ps1 # Set up venv (Changes terminal PATH to point to .venv)
 
 pip install <package-name> # Install Packages
 python -m pip install <package-name> # I have to use this because pip is not on path idk why
 python test.py # Run file
 
-deactivate # Turn off venv for now (NOT deleting it)
+deactivate # Turn off venv for now (restores PATH back to global Python, NOT deleting it)
 ```
 
 ## ⚡ Quick helper script
@@ -75,6 +75,11 @@ pip install -r requirements.txt
 - Run `pip freeze > requirements.txt` after installing any new package
 - Commit `requirements.txt` to Git
 - Do NOT commit `.venv/` to Git
+
+## gitignore
+
+venv comes with its own gitignore. This one is less optimal try to use a gitignore in the root of the project folder.
+This gitignore file should hide the venv, credentials, API keys etc etc. 
 
 ## �💡 Notes
 - You do not need to close the venv for Git commands like `git status` or `git commit`

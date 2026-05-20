@@ -1,0 +1,4 @@
+# ignore venv directory
+.venv/
+
+# More to be added later...
