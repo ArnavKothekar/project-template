@@ -36,6 +36,46 @@ deactivate # Turn off venv for now (NOT deleting it)
 
 > Note: the leading `.` is required to load the helper into the current shell.
 
+## � requirements.txt
+
+A simple list of all Python packages your project needs. Goes in the **root of `proj-template`**.
+
+#### Pip Freeze Method
+
+**When you install a package:**
+This writes all installed packages and versions to `requirements.txt`.
+```powershell
+pip install <package-name>
+pip freeze > requirements.txt
+```
+
+When you (or someone else) clone the project:
+```powershell
+. .\.venv\Scripts\Activate.ps1 # Remember I made my own custom script for this bit
+pip install -r requirements.txt
+```
+
+This installs **all** packages listed in the file into the venv.
+
+### Manual approach (if pip freeze doesn't work)
+
+Edit `requirements.txt` by hand:
+```
+requests==2.31.0
+numpy==1.24.3
+flask==3.0.0
+```
+
+Then install:
+```powershell
+pip install -r requirements.txt
+```
+
+### Best practice
+- Run `pip freeze > requirements.txt` after installing any new package
+- Commit `requirements.txt` to Git
+- Do NOT commit `.venv/` to Git
+
 ## �💡 Notes
 - You do not need to close the venv for Git commands like `git status` or `git commit`
 - Keep `.venv/` out of Git by adding it to `.gitignore`
