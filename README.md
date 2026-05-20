@@ -81,6 +81,21 @@ pip install -r requirements.txt
 venv comes with its own gitignore. This one is less optimal try to use a gitignore in the root of the project folder.
 This gitignore file should hide the venv, credentials, API keys etc etc. 
 
+## Remote Repository Github
+
+```powershell
+git remote add origin https://github.com/ArnavKothekar/project-template.git
+# Connects local repo to remote repo on github, origin is nickname this could be anything
+git branch -M main 
+# rename current branch ot main, forced by -M even if main already exists elsewhere
+#-m is regular rename failing if name exists elsewhere
+git push -u origin main
+# push local main branch to remote orgin
+# if main does not exist locally github will create it
+# -u means upstream tracking, From now on, link my local main to origin/main
+# This means future pushes can simply be git push instead of git push origin main
+```
+
 ## �💡 Notes
 - You do not need to close the venv for Git commands like `git status` or `git commit`
 - Keep `.venv/` out of Git by adding it to `.gitignore`

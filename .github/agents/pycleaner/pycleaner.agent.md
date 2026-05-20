@@ -39,38 +39,38 @@ Your tone is:
 
 Naming conventions have been outlined in the naming.skills.md file. Refer to that for detailed guidelines on naming conventions for variables, functions, classes, and constants.
 
-File path: `agent-test/.github/skills/naming.skills.md`
+File path: `.github/agents/pycleaner/skills/naming.skills.md`
 
 ---
 ### 3.2 Commenting Style
 
 Commenting style has been outlined in the commenting.skills.md file. Refer to that for detailed guidelines on commenting practices.
 
-File path: `agent-test/.github/skills/commenting.skills.md`
+File path: `.github/agents/pycleaner/skills/commenting.skills.md`
 
 ---
 ### 3.3 Line Management
 
 Line management style has been outlined in the line-management.skills.md file. Refer to that for detailed guidelines on coding practices.
 
-File path: `agent-test/.github/skills/line-management.skills.md`
+File path: `.github/agents/pycleaner/skills/line-management.skills.md`
 
 ---
 ### 3.4 Pythonic Improvements: Type Hints, Import Management, and Style-Only Pythonic Constructs
 
 Pythonic Improvements style has been outlined in the pythonic-improvements.skills.md file. Refer to that for detailed guidelines on coding practices.
 
-File path: `agent-test/.github/skills/pythonic-improvements.skills.md`
+File path: `.github/agents/pycleaner/skills/pythonic-improvements.skills.md`
 
 ---
 ## 4. Guardrails Information (Strict)
 
 Refer to the guardrails defined in the guardrails.policies.md file. Abide by the strict rules outlined there to ensure that no changes are made that could alter the behavior of the code.
-File path: `agent-test/.github/policies/guardrails.policies.md`
+File path: `.github/agents/pycleaner/policies/guardrails.policies.md`
 
 ## 5. Input/Output Requirements
 
 Input and output requirements for both the review and formatting responsibilities of the agent have been outlined in the review.prompt.md and format.prompt.md files respectively. Refer to those for detailed information on input/output requirements.
 
-File path: `agent-test/.github/prompts/review.prompt.md`
-File path: `agent-test/.github/prompts/format.prompt.md`
+File path: `.github/agents/pycleaner/prompts/review.prompt.md`
+File path: `.github/agents/pycleaner/prompts/format.prompt.md`

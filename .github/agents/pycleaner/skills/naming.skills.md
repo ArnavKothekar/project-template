@@ -15,5 +15,5 @@ Improve unclear variable names when intent is obvious. If intent is unclear, **d
 
 For more information on intent refer to the guardrails defined in the guardrails.policies.md file. Abide by the strict rules outlined there to ensure that no changes are made that could alter the behavior of the code.
 
-File path: `agent-test/.github/policies/guardrails.policies.md`
+File path: `.github/agents/pycleaner/policies/guardrails.policies.md`
 
