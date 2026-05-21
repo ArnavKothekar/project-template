@@ -88,14 +88,18 @@ This gitignore file should hide the venv, credentials, API keys etc etc.
 ```powershell
 git remote add origin https://github.com/ArnavKothekar/project-template.git
 # Connects local repo to remote repo on github, origin is nickname this could be anything
+
 git branch -M main 
 # rename current branch ot main, forced by -M even if main already exists elsewhere
 #-m is regular rename failing if name exists elsewhere
+
 git push -u origin main
 # push local main branch to remote orgin
 # if main does not exist locally github will create it
 # -u means upstream tracking, From now on, link my local main to origin/main
 # This means future pushes can simply be git push instead of git push origin main
+
+git fetch # kinda like git status but gets information of remote repo, run fetch then status for remote checkup
 ```
 
 What if I want to make changes on github and then have them reflect on the local?
@@ -109,6 +113,20 @@ git pull
 
 # LOCAL:  A → B → C → D ✅
 # REMOTE: A → B → C → D
+```
+
+What if there are local changes and remote changes to be added at the same time?
+```powershell
+# LAST STABLE STATE: A → B → C
+# LOCAL:  A → B → C → (E, only staged, i.e. git add)
+# REMOTE: A → B → C → (D, committed to remote)
+
+git stash # Temporarily save some changes then delete them (think like a cut and paste Ctrl X)
+# LOCAL:  A → B → C
+git pull # Bring remote changes into repo
+# LOCAL: A → B → C → D
+git stash pop # Bring back the local change back on top of whatever existing stuff is there
+# LOCAL: A → B → C → D → E
 ```
 
 ## �💡 Notes
