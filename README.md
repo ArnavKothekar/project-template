@@ -15,7 +15,9 @@ python -m venv .venv # Creates a new python install with its own packages folder
 
 ### Important Lines
 ```powershell
-Set-Location .\py-proj
+Set-Location .\proj-template
+# same as cd proj-template
+
 . .\.venv\Scripts\Activate.ps1 # Set up venv (Changes terminal PATH to point to .venv)
 
 pip install <package-name> # Install Packages
@@ -94,6 +96,19 @@ git push -u origin main
 # if main does not exist locally github will create it
 # -u means upstream tracking, From now on, link my local main to origin/main
 # This means future pushes can simply be git push instead of git push origin main
+```
+
+What if I want to make changes on github and then have them reflect on the local?
+```powershell
+# First make the changes needed then commit.
+# LOCAL:  A → B → C
+# REMOTE: A → B → C → D  (For example edited README on GitHub)
+
+git pull
+# “Bring remote changes into my local repo”
+
+# LOCAL:  A → B → C → D ✅
+# REMOTE: A → B → C → D
 ```
 
 ## �💡 Notes
